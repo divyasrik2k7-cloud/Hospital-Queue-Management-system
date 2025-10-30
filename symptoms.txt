@@ -1,0 +1,67 @@
+trauma,Emergency,3
+chest pain,Cardiology,3
+fever,Pediatrics,2
+rash,Dermatology,1
+stroke,Emergency,3
+memory loss,Geriatrics,2
+pregnancy,Gynecology,2
+headache,Neurology,2
+vomiting,Gastroenterology,2
+sore throat,ENT,1
+fracture,Orthopedics,3
+blurred vision,Ophthalmology,2
+anxiety,Psychiatry,2
+eczema,Dermatology,1
+cough,General Medicine,1
+fatigue,General Medicine,1
+body ache,General Medicine,1
+dizziness,General Medicine,2
+cold,General Medicine,1
+general,General Medicine,1
+heart attack,Emergency,3
+convulsions,Emergency,3
+respiratory distress,Emergency,3
+palpitations,Cardiology,2
+shortness of breath,Cardiology,3
+hypertension,Cardiology,2
+seizures,Neurology,3
+numbness,Neurology,2
+weakness,Neurology,2
+parkinson,Neurology,2
+abdominal pain,Gastroenterology,2
+indigestion,Gastroenterology,1
+jaundice,Gastroenterology,2
+diarrhea,Gastroenterology,1
+gallstones,Gastroenterology,2
+hearing loss,ENT,2
+sinusitis,ENT,1
+tonsillitis,ENT,1
+joint pain,Orthopedics,2
+arthritis,Orthopedics,2
+sports injury,Orthopedics,2
+cataracts,Ophthalmology,2
+glaucoma,Ophthalmology,2
+eye injury,Ophthalmology,3
+rashes,Pediatrics,1
+growth concern,Pediatrics,2
+congenital disorder,Pediatrics,3
+osteoporosis,Geriatrics,2
+mobility problem,Geriatrics,2
+menstrual disorder,Gynecology,2
+infertility,Gynecology,2
+urinary incontinence,Gynecology,2
+pelvic pain,Gynecology,2
+urinary tract issue,Urology,2
+kidney stones,Urology,2
+prostate problem,Urology,2
+incontinence,Urology,2
+cancer,Oncology,3
+lump,Oncology,2
+abnormal bleeding,Oncology,3
+depression,Psychiatry,2
+behavioral change,Psychiatry,2
+insomnia,Psychiatry,1
+substance abuse,Psychiatry,3
+dermatitis,Dermatology,1
+skin infection,Dermatology,2
+skin allergy,Dermatology,3
